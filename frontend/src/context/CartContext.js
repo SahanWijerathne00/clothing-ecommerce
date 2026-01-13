@@ -71,7 +71,6 @@ export const CartProvider = ({ children }) => {
     loadCart();
   }, []);
 
-  // Save guest cart to localStorage
   useEffect(() => {
     if (!localStorage.getItem("token")) {
       localStorage.setItem("cart", JSON.stringify(cartItems));
